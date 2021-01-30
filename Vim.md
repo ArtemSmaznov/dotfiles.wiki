@@ -1,1 +1,1 @@
-Vim config is for [Awesome Vim](https://github.com/amix/vimrc)
+Vim config is for [The Ultimate vimrc](https://github.com/amix/vimrc)
