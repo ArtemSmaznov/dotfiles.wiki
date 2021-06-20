@@ -1,1 +1,0 @@
-Vim config is for [The Ultimate vimrc](https://github.com/amix/vimrc)
